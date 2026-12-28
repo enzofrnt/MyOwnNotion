@@ -13,14 +13,14 @@
     "build": "tsc -p tsconfig.json --noEmit"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.12",
     "fast-check": "^4.10.2",
     "typescript": "^5.9.3",
-    "vitest": "^5.1.0"
+    "vitest": "^5.1.2"
   },
   "dependencies": {
     "decimal.js-light": "2.5.1",
     "fractional-indexing": "^4.0.0",
-    "minisearch": "7.2.0"
+    "minisearch": "7.3.0"
   }
 }
